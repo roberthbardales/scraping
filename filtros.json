@@ -1,0 +1,8 @@
+{
+  "search": ["python", "hacking", "django"],
+  "country_id": 1,
+  "from_age": 3,
+  "type_order": 1,
+  "job_category_id": [3],
+  "job_seniority": [2, 1, 4]
+}
